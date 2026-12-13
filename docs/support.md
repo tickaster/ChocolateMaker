@@ -9,7 +9,7 @@ Need help with **Chocolate Recipe Calculator**, found a bug, or have a feature r
 
 ## Contact
 * **Email:** [support@tickaster.com](mailto:support@tickaster.com)
-* **Bug Reports & Feature Requests:** [Open an issue on GitHub](https://github.com/[username]/[repo]/issues)
+* **Bug Reports & Feature Requests:** [Open an issue on GitHub](https://github.com/tickaster/ChocolateMaker/issues)
 
 ## Frequently Asked Questions
 
