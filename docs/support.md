@@ -3,9 +3,9 @@ layout: default
 title: Support
 ---
 
-# Chocolate Maker Support
+# Chocolate Recipe Calculator Support
 
-Need help with **Chocolate Maker**, found a bug, or have a feature request? Reach out using any of the options below.
+Need help with **Chocolate Recipe Calculator**, found a bug, or have a feature request? Reach out using any of the options below.
 
 ## Contact
 * **Email:** [support@tickaster.com](mailto:support@tickaster.com)

@@ -3,11 +3,11 @@ layout: default
 title: Privacy Policy
 ---
 
-# Privacy Policy for Chocolate Maker
+# Privacy Policy for Chocolate Recipe Calculator
 
 **Effective Date:** December 13, 2026
 
-**Chocolate Maker** ("the App") is built with privacy as a core principle. We do not collect, sell, rent, or monetize your personal data.
+**Chocolate Recipe Calculator** ("the App") is built with privacy as a core principle. We do not collect, sell, rent, or monetize your personal data.
 
 ## Data Collection and Storage
 * **No Tracking or Analytics:** The App does not use third-party analytics SDKs, advertising networks, or behavioral trackers.
